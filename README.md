@@ -23,7 +23,7 @@ CS2 ──HTTP POST (GSI JSON)──▶ your server ──Socket.IO──▶ bro
 
 ## Credits
 
-Radar/minimap assets from [boltobserv](https://github.com/boltgolt/boltobserv); architecture heavily informed by [Void HUD](https://github.com/NocYnTwoC/Void-HUD-Manager).
+Radar/minimap assets from [boltobserv](https://github.com/boltgolt/boltobserv); architecture heavily informed by [Void HUD](https://github.com/nsnsay/Void-HUD-Manager).
 
 ## License
 
